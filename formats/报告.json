@@ -1,0 +1,100 @@
+{
+  "name": "报告",
+  "description": "向上级汇报工作进展、情况说明、响应指示。信息性文种，不需要上级答复（区别于请示）。结尾无需请批示。",
+  "page": {
+    "paper_size": "A4",
+    "margin_top_cm": 3.7,
+    "margin_bottom_cm": 3.5,
+    "margin_left_cm": 2.8,
+    "margin_right_cm": 2.6,
+    "header_distance_cm": 2.5,
+    "footer_distance_cm": 2.5
+  },
+  "header": {
+    "issuing_authority_font": "方正小标宋简体",
+    "issuing_authority_size": 22,
+    "issuing_authority_color": "red",
+    "separator_line": true,
+    "separator_line_width_pt": 2
+  },
+  "doc_number": {
+    "font": "仿宋_GB2312",
+    "size": 16,
+    "alignment": "center"
+  },
+  "title": {
+    "font": "方正小标宋简体",
+    "size": 22,
+    "bold": false,
+    "alignment": "center",
+    "space_before_pt": 0,
+    "space_after_pt": 0,
+    "line_spacing_rule": "exact",
+    "line_spacing_pt": 29
+  },
+  "subject_line": {
+    "font": "仿宋_GB2312",
+    "size": 16,
+    "prefix": "主题词："
+  },
+  "body": {
+    "font": "仿宋_GB2312",
+    "size": 16,
+    "alignment": "justify",
+    "first_line_indent_chars": 2,
+    "line_spacing_rule": "exact",
+    "line_spacing_pt": 29,
+    "space_before_pt": 0,
+    "space_after_pt": 0
+  },
+  "headings": {
+    "h1": {
+      "font": "黑体",
+      "size": 16,
+      "bold": false,
+      "alignment": "justify",
+      "numbering": "chinese",
+      "numbering_format": "一、二、三",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 29
+    },
+    "h2": {
+      "font": "楷体_GB2312",
+      "size": 16,
+      "bold": false,
+      "alignment": "justify",
+      "numbering": "chinese_bracket",
+      "numbering_format": "（一）（二）（三）",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 29
+    },
+    "h3": {
+      "font": "仿宋_GB2312",
+      "size": 16,
+      "bold": true,
+      "alignment": "justify",
+      "numbering": "arabic_dot",
+      "numbering_format": "1. 2. 3.",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 29
+    }
+  },
+  "footer": {
+    "page_number": true,
+    "page_number_font": "仿宋_GB2312",
+    "page_number_size": 14,
+    "page_number_alignment": "center",
+    "page_number_format": "— {n} —"
+  },
+  "attachment": {
+    "label_font": "仿宋_GB2312",
+    "label_size": 16,
+    "prefix": "附件："
+  },
+  "signature": {
+    "font": "仿宋_GB2312",
+    "size": 16,
+    "alignment": "right",
+    "date_format": "〇年〇月〇日"
+  }
+}

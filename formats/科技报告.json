@@ -1,0 +1,98 @@
+{
+  "name": "科技报告",
+  "description": "适用于科研项目报告、技术总结",
+  "page": {
+    "paper_size": "A4",
+    "margin_top_cm": 3.0,
+    "margin_bottom_cm": 3.0,
+    "margin_left_cm": 3.0,
+    "margin_right_cm": 2.5,
+    "header_distance_cm": 2.0,
+    "footer_distance_cm": 2.0
+  },
+  "header": {
+    "issuing_authority_font": "黑体",
+    "issuing_authority_size": 16,
+    "issuing_authority_color": "black",
+    "separator_line": true,
+    "separator_line_width_pt": 1
+  },
+  "doc_number": {
+    "font": "仿宋GB2312",
+    "size": 14,
+    "alignment": "right"
+  },
+  "title": {
+    "font": "黑体",
+    "size": 22,
+    "bold": true,
+    "alignment": "center",
+    "space_before_pt": 12,
+    "space_after_pt": 12
+  },
+  "subject_line": {
+    "font": "仿宋GB2312",
+    "size": 14,
+    "prefix": "关键词："
+  },
+  "body": {
+    "font": "宋体",
+    "size": 14,
+    "alignment": "justify",
+    "first_line_indent_chars": 2,
+    "line_spacing_rule": "exact",
+    "line_spacing_pt": 26,
+    "space_before_pt": 0,
+    "space_after_pt": 0
+  },
+  "headings": {
+    "h1": {
+      "font": "黑体",
+      "size": 16,
+      "bold": true,
+      "alignment": "left",
+      "numbering": "chinese",
+      "numbering_format": "一、二、三",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 26
+    },
+    "h2": {
+      "font": "黑体",
+      "size": 14,
+      "bold": true,
+      "alignment": "left",
+      "numbering": "chinese_bracket",
+      "numbering_format": "（一）（二）（三）",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 26
+    },
+    "h3": {
+      "font": "宋体",
+      "size": 14,
+      "bold": true,
+      "alignment": "left",
+      "numbering": "arabic_dot",
+      "numbering_format": "1. 2. 3.",
+      "line_spacing_rule": "exact",
+      "line_spacing_pt": 26
+    }
+  },
+  "footer": {
+    "page_number": true,
+    "page_number_font": "宋体",
+    "page_number_size": 12,
+    "page_number_alignment": "center",
+    "page_number_format": "- {n} -"
+  },
+  "attachment": {
+    "label_font": "宋体",
+    "label_size": 14,
+    "prefix": "附件："
+  },
+  "signature": {
+    "font": "仿宋GB2312",
+    "size": 14,
+    "alignment": "right",
+    "date_format": "YYYY年MM月DD日"
+  }
+}
